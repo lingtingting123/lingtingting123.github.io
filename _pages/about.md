@@ -46,7 +46,7 @@ DANCE is a test-time adaptation framework for VLMs that jointly redesigns cache 
 <div class='paper-box'>
 <div markdown="1">
 
-**KDD 2027 · To appear**
+**KDD 2027**
 
 **AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection**
 
