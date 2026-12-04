@@ -52,8 +52,6 @@ DANCE is a test-time adaptation framework for VLMs that jointly redesigns cache 
 
 Xuanting Fan, Chenyu Wang, **Shunge Zou**, Qi Zhang, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo
 
-[Publication listing](https://juweipku.github.io/publications/)
-
 </div>
 </div>
 
