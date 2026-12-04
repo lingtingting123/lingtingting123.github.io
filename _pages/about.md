@@ -32,21 +32,18 @@ My research interests lie in reliable and adaptive foundation models. My previou
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> ACL 2026 Findings </div><img src='images/dance.jpg' alt="paper preview" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> ACL 2026 Findings </div><img src='images/dance-framework.png' alt="DANCE framework overview" width="1365" height="555"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DANCE: Diversity-attended Dynamic Caching with Asymmetric Quantization for Test-time Adaptation of Vision-language Models](https://aclanthology.org/2026.findings-acl.1860/)
 
 **Shunge Zou**, Changhu Wang, Wei Ju, Ziyue Qiao, Xiao Luo
 
-DANCE is a test-time adaptation framework for VLMs that jointly redesigns cache maintenance and retrieval under distribution shift. It introduces diversity-attended dynamic caching to maintain representative class-wise prototypes, and asymmetric quantization as a unified retrieval primitive to stabilize visual-space similarity under streaming shift.  
 </div>
 </div>
 
-<div class='paper-box'>
-<div markdown="1">
-
-**KDD 2027**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> KDD 2027 </div><img src='images/aurora-framework.png' alt="AURORA framework overview" width="1503" height="441"></div></div>
+<div class='paper-box-text' markdown="1">
 
 **AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection**
 

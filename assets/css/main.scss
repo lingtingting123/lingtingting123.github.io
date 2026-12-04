@@ -47,7 +47,7 @@
     flex-direction: row;
     flex-wrap: wrap;
     border-bottom: 1px #efefef solid;
-    padding: 2em 0 2em 0;
+    padding: 1.25em 0;
     
 
     .paper-box-image{
@@ -55,7 +55,13 @@
         display: flex;
         width: 100%;
         order: 2;
+        > div {
+            width: 100%;
+        }
         img {
+            display: block;
+            width: 100%;
+            height: auto;
             max-width: 400px;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
             object-fit: cover;
@@ -100,9 +106,8 @@ h1:before, .anchor:before {
 
 .badge {
     padding: 0.25rem 0.75rem;
-    position: absolute;
-    margin-top: .5em;
-    margin-left: -.5em;
+    display: inline-block;
+    margin-bottom: .6em;
     color: white;
     background-color: #00369f;
     font-size: .75em;
