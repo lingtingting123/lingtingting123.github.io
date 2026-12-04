@@ -43,6 +43,20 @@ DANCE is a test-time adaptation framework for VLMs that jointly redesigns cache 
 </div>
 </div>
 
+<div class='paper-box'>
+<div markdown="1">
+
+**KDD 2027 · To appear**
+
+**AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection**
+
+Xuanting Fan, Chenyu Wang, **Shunge Zou**, Qi Zhang, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo
+
+[Publication listing](https://juweipku.github.io/publications/)
+
+</div>
+</div>
+
 # 💻 Internships
 - *2025.05 - present*, Research Internship, [University of Wisconsin - Madison](https://www.wisc.edu/), USA.
 
