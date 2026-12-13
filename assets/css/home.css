@@ -8,8 +8,6 @@
   --accent-soft: #f4ece2;
   --line: #e9e1d7;
   --header: rgba(252, 249, 245, 0.9);
-  --hero-start: #fffdfa;
-  --hero-end: #f5ede1;
   --shadow: 0 12px 36px rgba(60, 43, 28, 0.055);
   --heading-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
@@ -24,8 +22,6 @@
     --accent-soft: #3a2d23;
     --line: #3b322b;
     --header: rgba(34, 29, 25, 0.92);
-    --hero-start: #28221d;
-    --hero-end: #36291f;
     --shadow: 0 12px 36px rgba(0, 0, 0, 0.14);
   }
 }
@@ -149,15 +145,10 @@ img {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(6.75rem, 10vw, 8rem);
+  grid-template-columns: minmax(0, 1fr) clamp(6rem, 9.5vw, 7.5rem);
   align-items: center;
   gap: clamp(1.25rem, 3.2vw, 2.5rem);
-  margin-top: 1.6rem;
-  padding: clamp(1.3rem, 2.6vw, 2.15rem) clamp(1.6rem, 3vw, 2.5rem);
-  border: 1px solid var(--line);
-  border-radius: 1.5rem;
-  background: linear-gradient(125deg, var(--hero-start) 38%, var(--hero-end));
-  box-shadow: var(--shadow);
+  margin-top: clamp(1.65rem, 3.5vw, 3rem);
 }
 
 .hero-copy h1 {
@@ -193,14 +184,6 @@ img {
 
 .hero-copy > p:first-of-type {
   margin-top: 0.85rem;
-}
-
-.hero-portrait {
-  padding: 0.28rem;
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  background: var(--surface);
-  box-shadow: var(--shadow);
 }
 
 .hero-portrait img {
@@ -412,10 +395,6 @@ img {
 }
 
 @media (min-width: 900px) {
-  .hero {
-    padding-block: 1.5rem;
-  }
-
   .hero-copy {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -479,10 +458,9 @@ img {
   }
 
   .hero {
-    grid-template-columns: minmax(0, 1fr) clamp(5rem, 24vw, 7rem);
+    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 22vw, 6.6rem);
     column-gap: 0.75rem;
     row-gap: 0.85rem;
-    padding: clamp(1.15rem, 4.5vw, 1.9rem);
   }
 
   .hero-copy {
@@ -510,8 +488,6 @@ img {
 
   .hero-portrait {
     grid-area: 1 / 2;
-    padding: 0.22rem;
-    border-radius: 0.85rem;
   }
 
   .hero-portrait img {
