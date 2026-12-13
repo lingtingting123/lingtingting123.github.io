@@ -159,10 +159,14 @@ img {
 .hero {
   --portrait-width: 75px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--portrait-width);
+  grid-template-columns: var(--portrait-width) minmax(0, 1fr);
   align-items: center;
   gap: clamp(1.25rem, 3.2vw, 2.5rem);
   margin-top: clamp(1.65rem, 3.5vw, 3rem);
+}
+
+.hero-copy {
+  grid-area: 1 / 2;
 }
 
 .hero-copy h1 {
@@ -198,6 +202,10 @@ img {
 
 .hero-copy > p:first-of-type {
   margin-top: 0.85rem;
+}
+
+.hero-portrait {
+  grid-area: 1 / 1;
 }
 
 .hero-portrait img {
@@ -519,7 +527,7 @@ img {
   }
 
   .hero-heading {
-    grid-area: 1 / 1;
+    grid-area: 1 / 2;
   }
 
   .hero-copy h1 {
@@ -535,10 +543,6 @@ img {
     grid-column: 1 / -1;
     margin-top: 0;
     font-size: 0.94rem;
-  }
-
-  .hero-portrait {
-    grid-area: 1 / 2;
   }
 
   .hero-actions {
