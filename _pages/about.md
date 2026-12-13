@@ -10,23 +10,22 @@ redirect_from:
 <section class="hero" id="about-me" aria-labelledby="name" tabindex="-1">
   <div class="hero-copy">
     <div class="hero-heading">
-      <h1 id="name">{{ site.author.name }}</h1>
+      <h1 id="name">
+        <span>{{ site.author.name }}</span>
+        <span class="hero-name-zh" lang="zh-Hans">邹顺戈</span>
+      </h1>
       <p class="hero-role">Computer Science · Sichuan University</p>
     </div>
     <p>I'm a B.S. candidate in Computer Science with Honor (2023–2027) at Sichuan University. Since 2025, I've been a research intern advised by <a href="https://luoxiao12.github.io/" target="_blank" rel="noopener">Prof. Xiao Luo</a> (UW–Madison) and <a href="https://qiaoziyue.com/" target="_blank" rel="noopener">Prof. Ziyue Qiao</a> (GBU). I also collaborate closely with <a href="https://juweipku.github.io/" target="_blank" rel="noopener">Prof. Wei Ju</a> (SCU).</p>
     <p>I study reliable and adaptive foundation models, with previous work on adaptive vision-language models and reliable language models. I'm currently exploring agentic reinforcement learning.</p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="#-publications">View publications <span aria-hidden="true">↓</span></a>
-      {% if site.author.email %}
-        <a class="button button-secondary" href="mailto:{{ site.author.email }}">Email <span aria-hidden="true">↗</span></a>
-      {% endif %}
-    </div>
+    {% if site.author.email %}
+      <div class="hero-actions">
+        <a class="button" href="mailto:{{ site.author.email }}">Email <span aria-hidden="true">↗</span></a>
+      </div>
+    {% endif %}
   </div>
   <figure class="hero-portrait">
     <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}" width="1576" height="2302" fetchpriority="high">
-    {% if site.author.location %}
-      <figcaption>{{ site.author.location }}</figcaption>
-    {% endif %}
   </figure>
 </section>
 
@@ -61,9 +60,13 @@ redirect_from:
   <div class="details-card">
     <div class="detail-row">
       <p class="detail-date"><time datetime="2025-05">May 2025</time> – Present</p>
-      <div>
-        <h3>Research Internship</h3>
-        <p><a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin–Madison</a>, USA</p>
+      <div class="school">
+        <!-- Official W Crest from the UW–Madison digital logo bundle. -->
+        <img class="school-crest" src="{{ '/images/uw-madison-crest.svg' | relative_url }}" alt="" width="48" height="48" loading="lazy" decoding="async">
+        <div>
+          <h3>Research Internship</h3>
+          <p><a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin–Madison</a>, USA</p>
+        </div>
       </div>
     </div>
   </div>
