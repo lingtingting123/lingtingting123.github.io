@@ -157,8 +157,9 @@ img {
 }
 
 .hero {
+  --portrait-width: 75px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(6rem, 9.5vw, 7.5rem);
+  grid-template-columns: minmax(0, 1fr) var(--portrait-width);
   align-items: center;
   gap: clamp(1.25rem, 3.2vw, 2.5rem);
   margin-top: clamp(1.65rem, 3.5vw, 3rem);
@@ -202,11 +203,26 @@ img {
 .hero-portrait img {
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
   border-radius: 50%;
-  background: #fff;
-  object-fit: cover;
-  object-position: center 36%;
+}
+
+/* Preserve the original portrait sizes, proportions, and frame. */
+@media (min-width: 57.8125em) {
+  .hero {
+    --portrait-width: 136.52px;
+  }
+
+  .hero-portrait img {
+    padding: 4px;
+    border: 2px solid #e8e8e8;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+@media (min-width: 80em) {
+  .hero {
+    --portrait-width: 175px;
+  }
 }
 
 .hero-actions {
@@ -494,7 +510,6 @@ img {
   }
 
   .hero {
-    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 22vw, 6.6rem);
     column-gap: 0.75rem;
     row-gap: 0.85rem;
   }
