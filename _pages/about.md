@@ -30,7 +30,7 @@ redirect_from:
 </section>
 
 <section class="content-section" id="-publications" aria-labelledby="publications-heading">
-  <h2 id="publications-heading">Publications</h2>
+  <h2 id="publications-heading"><span class="section-icon icon-publications" aria-hidden="true"></span>Publications</h2>
   <div class="publication-list">
     <article class="publication">
       <div class="publication-copy">
@@ -56,7 +56,7 @@ redirect_from:
 </section>
 
 <section class="content-section details-section" id="-internships" aria-labelledby="internships-heading">
-  <h2 id="internships-heading">Internships</h2>
+  <h2 id="internships-heading"><span class="section-icon icon-internships" aria-hidden="true"></span>Internships</h2>
   <div class="details-card">
     <div class="detail-row">
       <p class="detail-date"><time datetime="2025-05">May 2025</time> – Present</p>
@@ -73,7 +73,7 @@ redirect_from:
 </section>
 
 <section class="content-section details-section" id="-education" aria-labelledby="education-heading">
-  <h2 id="education-heading">Education</h2>
+  <h2 id="education-heading"><span class="section-icon icon-education" aria-hidden="true"></span>Education</h2>
   <div class="details-card">
     <div class="detail-row">
       <p class="detail-date"><time datetime="2023-09">Sep 2023</time> – Present</p>
@@ -93,7 +93,7 @@ redirect_from:
 </section>
 
 <section class="content-section details-section" id="-honors-and-awards" aria-labelledby="honors-heading">
-  <h2 id="honors-heading">Honors and Awards</h2>
+  <h2 id="honors-heading"><span class="section-icon icon-honors" aria-hidden="true"></span>Honors and Awards</h2>
   <ul class="details-card awards" role="list">
     <li class="detail-row">
       <p class="detail-date"><time datetime="2025-12">Dec 2025</time></p>

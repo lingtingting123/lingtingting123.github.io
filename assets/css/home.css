@@ -1,11 +1,21 @@
+@font-face {
+  font-family: "Homepage Icons";
+  src: url("../fonts/fa-solid-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: block;
+}
+
 :root {
   color-scheme: light dark;
   --background: #f7f5f1;
   --surface: #fffdfa;
   --text: #352e27;
   --muted: #645a50;
+  --intro-text: #50443a;
   --accent: #795637;
   --accent-soft: #f4ece2;
+  --venue-bg: #ecdbc4;
+  --venue-text: #6a4529;
   --line: #e9e1d7;
   --header: rgba(252, 249, 245, 0.9);
   --shadow: 0 12px 36px rgba(60, 43, 28, 0.055);
@@ -18,8 +28,11 @@
     --surface: #231f1b;
     --text: #eee7de;
     --muted: #c1b4a6;
+    --intro-text: #e2d7cb;
     --accent: #e0b792;
     --accent-soft: #3a2d23;
+    --venue-bg: #4c3424;
+    --venue-text: #f1ca9f;
     --line: #3b322b;
     --header: rgba(34, 29, 25, 0.92);
     --shadow: 0 12px 36px rgba(0, 0, 0, 0.14);
@@ -171,7 +184,7 @@ img {
 
 .hero-role {
   margin-top: 0.42rem;
-  color: var(--muted);
+  color: var(--intro-text);
   font-size: 1rem;
   line-height: 1.35;
 }
@@ -179,7 +192,7 @@ img {
 .hero-copy > p {
   max-width: 90ch;
   margin-top: 0.5rem;
-  color: var(--muted);
+  color: var(--intro-text);
 }
 
 .hero-copy > p:first-of-type {
@@ -189,8 +202,8 @@ img {
 .hero-portrait img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
-  border-radius: 0.72rem;
+  aspect-ratio: 3 / 4;
+  border-radius: 50%;
   background: #fff;
   object-fit: cover;
   object-position: center 36%;
@@ -227,11 +240,34 @@ img {
 }
 
 .content-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
   font-family: var(--heading-font);
   font-size: clamp(1.45rem, 2.6vw, 1.8rem);
   font-weight: 500;
   letter-spacing: -0.01em;
 }
+
+.section-icon {
+  display: inline-grid;
+  width: 1.05em;
+  height: 1.05em;
+  flex: none;
+  place-items: center;
+  border-radius: 0.28em;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.section-icon::before {
+  font: 900 0.52em/1 "Homepage Icons";
+}
+
+.icon-publications::before { content: "\f518"; }
+.icon-internships::before { content: "\f0b1"; }
+.icon-education::before { content: "\f19d"; }
+.icon-honors::before { content: "\f559"; }
 
 .publication-list {
   display: grid;
@@ -258,10 +294,10 @@ img {
   display: inline-block;
   padding: 0.26rem 0.65rem;
   border-radius: 100px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--venue-bg);
+  color: var(--venue-text);
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .publication h3 {
@@ -488,10 +524,6 @@ img {
 
   .hero-portrait {
     grid-area: 1 / 2;
-  }
-
-  .hero-portrait img {
-    border-radius: 0.64rem;
   }
 
   .hero-actions {
