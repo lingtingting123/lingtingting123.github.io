@@ -1,0 +1,87 @@
+---
+permalink: /
+title: ""
+excerpt: ""
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+---
+
+{% if site.google_scholar_stats_use_cdn %}
+{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
+{% else %}
+{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
+{% endif %}
+{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+
+<span class='anchor' id='about-me'></span>
+
+Hi! I'm Shunge Zou, a B.S. Candidate in Computer Science with Honor at Sichuan University (2023–2027). 
+Since 2025, I started my research internship, where I am fortunate to be 
+advised by [Prof. Xiao Luo](https://luoxiao12.github.io/) (UW-Madison) and 
+[Prof. Ziyue Qiao](https://qiaoziyue.com/) (GBU). I also collaborate closely with 
+[Prof. Wei Ju](https://juweipku.github.io/) (SCU).
+My research interests lie in reliable and adaptive foundation models. My previous work has studied adaptive vision-language models and reliable language models, and I am recently exploring agentic reinforcement learning.
+
+
+
+<!-- # 🔥 News
+- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
+
+# 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> ACL 2026 Findings </div><img src='images/dance-framework.png' alt="DANCE framework overview" width="1365" height="555"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DANCE: Diversity-attended Dynamic Caching with Asymmetric Quantization for Test-time Adaptation of Vision-language Models](https://aclanthology.org/2026.findings-acl.1860/)
+
+**Shunge Zou**, Changhu Wang, Wei Ju, Ziyue Qiao, Xiao Luo
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> KDD 2027 </div><img src='images/aurora-framework.png' alt="AURORA framework overview" width="1503" height="441"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection**
+
+Xuanting Fan, Chenyu Wang, **Shunge Zou**, Qi Zhang, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo
+
+</div>
+</div>
+
+# 💻 Internships
+- *2025.05 - present*, Research Internship, [University of Wisconsin - Madison](https://www.wisc.edu/), USA.
+
+
+# 📖 Education
+<div class='school-list'>
+<div class='school-item'>
+  <div class='school-logo'><img src='images/scu.png' alt="Sichuan University"></div>
+  <div class='school-text' markdown="1">
+  *2023.09 - present*, B.S. Candidate in Computer Science with Honor, Sichuan University
+  </div>
+</div>
+</div>
+
+**English proficiency:** TOEFL **5.5/6**.
+
+# 🎖 Honors and Awards
+- *2025.12*, National Scholarship, Ministry of Education, China.
+- *2024.12*, National Scholarship, Ministry of Education, China.
+- *2024.10*, First-Class Scholarship, Sichuan University (Top 1%).
+
+
+<!-- # 💬 Invited Talks
+- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
+
+
+<!-- 
+<br>
+
+<div style="width: 300px; height: 200px; overflow: hidden; margin: 0 auto;">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=tt&d=BcrM0fkNxoe20Vnth_-J_CaOsYoubXBEWPLVc2YWMeI"></script>
+</div> -->
