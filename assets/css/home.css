@@ -84,7 +84,7 @@ img {
 }
 
 .shell {
-  width: min(1120px, calc(100% - 3rem));
+  width: min(1060px, calc(100% - 3rem));
   margin-inline: auto;
 }
 
