@@ -214,7 +214,7 @@ img {
   border-radius: 50%;
 }
 
-/* Preserve the original portrait sizes, proportions, and frame. */
+/* Keep the portrait's natural proportions and original desktop frame. */
 @media (min-width: 57.8125em) {
   .hero {
     --portrait-width: 136.52px;
@@ -229,7 +229,7 @@ img {
 
 @media (min-width: 80em) {
   .hero {
-    --portrait-width: 175px;
+    --portrait-width: 160px;
   }
 }
 
