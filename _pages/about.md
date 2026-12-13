@@ -16,8 +16,14 @@ redirect_from:
       </h1>
       <p class="hero-role">Computer Science · Sichuan University</p>
     </div>
-    <p>Hi! I'm Shunge Zou, a B.S. Candidate in Computer Science with Honor at Sichuan University (2023–2027). Since 2025, I've been a research intern advised by <a href="https://luoxiao12.github.io/" target="_blank" rel="noopener">Prof. Xiao Luo</a> (UW–Madison) and <a href="https://qiaoziyue.com/" target="_blank" rel="noopener">Prof. Ziyue Qiao</a> (GBU). I also collaborate closely with <a href="https://juweipku.github.io/" target="_blank" rel="noopener">Prof. Wei Ju</a> (SCU).</p>
-    <p>I study reliable and adaptive foundation models, with previous work on adaptive vision-language models and reliable language models. I'm currently exploring agentic reinforcement learning.</p>
+    <p>
+      Hi! I'm Shunge Zou, a B.S. Candidate in Computer Science with Honor at Sichuan University (2023–2027).
+      Since 2025, I started my research internship, where I am fortunate to be
+      advised by <a href="https://luoxiao12.github.io/" target="_blank" rel="noopener">Prof. Xiao Luo</a> (UW-Madison) and
+      <a href="https://qiaoziyue.com/" target="_blank" rel="noopener">Prof. Ziyue Qiao</a> (GBU). I also collaborate closely with
+      <a href="https://juweipku.github.io/" target="_blank" rel="noopener">Prof. Wei Ju</a> (SCU).
+      My research interests lie in reliable and adaptive foundation models. My previous work has studied adaptive vision-language models and reliable language models, and I am recently exploring agentic reinforcement learning.
+    </p>
     {% if site.author.email %}
       <div class="hero-actions">
         <a class="button" href="mailto:{{ site.author.email }}">Email <span aria-hidden="true">↗</span></a>
