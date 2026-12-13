@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="{{ page.description | escape }}">
+    {% include seo.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#about-me">Skip to content</a>
+    <header class="site-header">
+      <nav class="site-nav shell" aria-label="Main navigation">
+        <a class="site-name" href="{{ '/#about-me' | relative_url }}">{{ site.author.name }}</a>
+        <ul class="site-links">
+          {% for item in site.data.navigation.main %}
+            <li>
+              <a href="{{ item.url | relative_url }}"{% if item.short_title %} aria-label="{{ item.title }}"{% endif %}>
+                {% if item.short_title %}
+                  <span class="nav-full">{{ item.title }}</span>
+                  <span class="nav-short">{{ item.short_title }}</span>
+                {% else %}
+                  {{ item.title }}
+                {% endif %}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </header>
+
+    <main class="shell">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer shell">
+      <span>{{ site.author.name }}</span>
+      <a href="#about-me">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+  </body>
+</html>

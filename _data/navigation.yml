@@ -1,6 +1,7 @@
 # main links links
 main:
   - title: "About Me"
+    short_title: "About"
     url: "/#about-me"
 
   # - title: "News"
@@ -19,4 +20,5 @@ main:
     url: "/#-education"
 
   - title: "Honors and Awards"
+    short_title: "Honors"
     url: "/#-honors-and-awards"
