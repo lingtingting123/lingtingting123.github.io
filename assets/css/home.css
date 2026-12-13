@@ -516,3 +516,11 @@ img {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+@media (max-width: 360px) {
+  .site-links {
+    width: 100%;
+    justify-content: space-between;
+    column-gap: 0.25rem;
+  }
+}
