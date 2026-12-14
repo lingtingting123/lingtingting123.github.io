@@ -70,8 +70,8 @@ redirect_from:
         <!-- Official W Crest from the UW–Madison digital logo bundle. -->
         <img class="school-crest" src="{{ '/images/uw-madison-crest.svg' | relative_url }}" alt="" width="48" height="48" loading="lazy" decoding="async">
         <div>
-          <h3>Research Internship</h3>
-          <p><a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin–Madison</a>, USA</p>
+          <h3><a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin–Madison</a></h3>
+          <p>Research Internship</p>
         </div>
       </div>
     </div>
