@@ -11,8 +11,8 @@ title                    : "Shunge Zou's Homepage"
 repository               : "lingtingting123/lingtingting123.github.io"
 google_scholar_stats_use_cdn : true
 
-# google analytics
-google_analytics_id        : "G-KJXZYK04ZM"
+# Cloudflare Web Analytics
+cloudflare_analytics_token : "26c680fdcbed4ec69aa33a0ff526a353"
 
 # SEO Related
 # google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
