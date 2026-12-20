@@ -1,13 +1,101 @@
-{% if page.analytics != false %}
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}"></script>
+{% if site.google_analytics_id and page.analytics != false %}
+<div class="analytics-control">
+  <button type="button" class="analytics-settings" id="analytics-settings" aria-controls="analytics-privacy" aria-expanded="false">Privacy</button>
+  <aside class="analytics-notice" id="analytics-privacy" aria-labelledby="analytics-privacy-title" hidden>
+    <h2 id="analytics-privacy-title">Analytics &amp; privacy</h2>
+    <p>With your permission, this site uses Google Analytics and cookies to understand visits, interactions, approximate locations and traffic sources. You can change your choice here at any time.</p>
+    <p><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a></p>
+    <div class="analytics-choices">
+      <button type="button" data-analytics-choice="deny">Decline</button>
+      <button type="button" data-analytics-choice="allow">Allow analytics</button>
+    </div>
+  </aside>
+</div>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  (function () {
+    var measurementId = {{ site.google_analytics_id | jsonify }};
+    var preferenceKey = 'homepage-analytics-consent';
+    var notice = document.getElementById('analytics-privacy');
+    var settings = document.getElementById('analytics-settings');
+    var initialized = false;
+    var disabledFlag = 'ga-disable-' + measurementId;
+    window[disabledFlag] = true;
 
-  gtag('config', "{{ site.google_analytics_id }}");
+    function showNotice(visible) {
+      notice.hidden = !visible;
+      settings.setAttribute('aria-expanded', String(visible));
+    }
+
+    function startAnalytics() {
+      window[disabledFlag] = false;
+      if (initialized) {
+        window.gtag('consent', 'update', { analytics_storage: 'granted' });
+        return;
+      }
+
+      initialized = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+      window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId, {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+
+      var tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+      document.head.appendChild(tag);
+    }
+
+    function stopAnalytics() {
+      window[disabledFlag] = true;
+      if (initialized) {
+        window.gtag('consent', 'update', { analytics_storage: 'denied' });
+      }
+      var analyticsCookies = ['_ga', '_ga_' + measurementId.slice(2)];
+      analyticsCookies.forEach(function (name) {
+        var expired = name + '=; Max-Age=0; Path=/; SameSite=Lax';
+        document.cookie = expired;
+        document.cookie = expired + '; Domain=' + location.hostname;
+      });
+    }
+
+    function saveChoice(choice) {
+      try {
+        localStorage.setItem(preferenceKey, choice);
+      } catch (error) {
+        // Keep the choice for the current page if storage is unavailable.
+      }
+      if (choice === 'allow') startAnalytics();
+      else stopAnalytics();
+      showNotice(false);
+    }
+
+    settings.addEventListener('click', function () {
+      showNotice(notice.hidden);
+    });
+    notice.querySelectorAll('[data-analytics-choice]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        saveChoice(button.dataset.analyticsChoice);
+      });
+    });
+
+    var previousChoice;
+    try {
+      previousChoice = localStorage.getItem(preferenceKey);
+    } catch (error) {
+      previousChoice = null;
+    }
+    if (previousChoice === 'allow') startAnalytics();
+    else if (previousChoice !== 'deny') showNotice(true);
+  }());
 </script>
-
 {% endif %}

@@ -37,8 +37,8 @@
 
     <footer class="site-footer shell">
       <span>{{ site.author.name }}</span>
+      {% include analytics.html %}
       <a href="#about-me">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
-    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
   </body>
 </html>
