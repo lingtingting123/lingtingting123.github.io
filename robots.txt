@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /images/image_medium.png
+Disallow: /images/face_high.jpg
