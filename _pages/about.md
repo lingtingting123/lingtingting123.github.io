@@ -87,7 +87,7 @@ redirect_from:
         <img src="{{ '/images/scu.png' | relative_url }}" alt="" width="48" height="48" loading="lazy" decoding="async">
         <div>
           <h3>Sichuan University</h3>
-          <p>B.S. Candidate in Computer Science with Honor</p>
+          <p>B.S. Candidate in Computer Science with Honor · GPA&nbsp;<strong>3.96/4.00</strong></p>
         </div>
       </div>
     </div>
