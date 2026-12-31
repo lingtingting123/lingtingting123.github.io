@@ -22,6 +22,9 @@ google_site_verification   : "XKSj2tL3_nVBP8op5SQzoWClY0oc4IYaHrRlwTxaYlU"
 # Site Author
 author:
   name             : "Shunge Zou"
+  same_as:
+    - "https://aclanthology.org/people/shunge-zou/"
+    - "https://github.com/lingtingting123"
   avatar           : "images/image_medium.png"
   bio              : "Undergraduate Student @ Sichuan University"
   location         : "Chengdu, China"

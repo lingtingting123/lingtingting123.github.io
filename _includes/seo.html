@@ -8,7 +8,23 @@
   {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
 {% endif %}
 
-<title>{{ site.title }} - Homepage</title>
+<title>{{ site.title | escape }}</title>
+
+{% if page.layout == "home" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ page.url | absolute_url | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "name": {{ site.author.name | jsonify }},
+        "description": {{ page.description | jsonify }},
+        "sameAs": {{ site.author.same_as | jsonify }}
+      }
+    }
+  </script>
+{% endif %}
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}
